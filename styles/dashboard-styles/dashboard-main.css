@@ -1,0 +1,128 @@
+body {
+  min-height: 100vh;
+}
+
+.recent_transaction_con {
+  display: flex;
+  flex-direction: column;
+  padding: 1.6rem;
+  background-color: rgba(0, 0, 0, 0.4);
+  margin-top: 1.6rem;
+  margin-bottom: 7rem;
+  border-radius: 1.6rem;
+}
+.accounts {
+  display: flex;
+  flex-direction: column;
+  padding: 1.6rem;
+  background-color: rgba(0, 0, 0, 0.4);
+  margin-top: 1.6rem;
+  border-radius: 1.6rem;
+}
+.dashboard_main {
+  padding: 0rem 1.6rem 2rem 1.6rem;
+}
+.accounts_hd {
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  padding-bottom: 0.8rem;
+  color: var(--text-primary);
+}
+
+.view_all {
+  color: var(--primary-dark);
+}
+.account_detail,
+.transaction_detail {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 1.6rem;
+}
+.transaction_detail {
+  padding-bottom: 0.8rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  margin-top: 0.8rem;
+}
+.transaction_detail:last-child {
+  border-bottom: none;
+}
+.detail_left {
+  display: flex;
+  gap: 0.8rem;
+  align-items: center;
+  color: var(--text-primary);
+}
+.flex_row {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  font-size: 1.2rem;
+}
+.account_id {
+  color: var(--text);
+}
+.account_mode {
+  background-color: #36e97862;
+  padding: 0.2rem 0.4rem;
+  border-radius: 0.8rem;
+  color: #36e978;
+  display: flex;
+  justify-content: center;
+}
+.detail_right {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  align-items: end;
+}
+.account_bal {
+  color: var(--text-primary);
+  font-size: 1.2rem;
+}
+.balance_view_con {
+  display: flex;
+  align-items: center;
+}
+.bottom_navigation {
+  margin: 0rem 0.4rem 0.4rem 0.4rem;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 7rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: var(--gradient-secondary);
+  border-radius: 3rem;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 1.6rem;
+  gap: 0.4rem;
+  z-index: 100;
+}
+.action_con {
+  display: flex;
+  width: 6rem;
+  padding: 1.2rem;
+  border-radius: 3rem;
+  flex-direction: column;
+  gap: 0.4rem;
+  justify-content: center;
+  align-items: center;
+  color: var(--text-primary);
+  font-size: 0.8rem;
+}
+/* .action_con:hover { */
+/* background: var(--gradient-secondary); */
+/* } */
+/* .action_con:focus { */
+/* background: var(--gradient-primary); */
+/* } */
+.transfer {
+  background: var(--gradient-primary);
+  padding: 1.2rem;
+  border-radius: 50%;
+  margin-top: -2.6rem;
+}

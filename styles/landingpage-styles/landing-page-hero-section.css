@@ -1,0 +1,145 @@
+.hero_top {
+  display: flex;
+  justify-content: space-between;
+  padding: 4rem 1rem;
+  flex: 1;
+  flex-direction: column;
+}
+.hero_section {
+  display: flex;
+}
+.banking_vector_img {
+  position: absolute;
+  top: 3rem;
+  left: 15rem;
+}
+.banking_vector_img img {
+  height: 20rem;
+  width: 20rem;
+}
+.section_layer1 {
+  display: flex;
+  /* align-items: center; */
+  color: var(--text-primary);
+  line-height: 1.2;
+  flex-direction: column;
+  gap: var(--font-xs);
+}
+.section_layer1 span {
+  color: var(--primary-light);
+}
+.ad_img {
+  width: 20rem;
+}
+.section_layer1 p {
+  font-weight: var(--font-normal);
+}
+.open_acc_btn {
+  background: var(--gradient-btn-primary);
+}
+.hero_cta {
+  display: flex;
+  gap: 1rem;
+  flex-direction: column;
+  flex: 1;
+  margin-top: 1.6rem;
+}
+/* .hero_cta .btn { */
+/* margin-right: 12rem; */
+/* } */
+.active_customers_con {
+  padding-top: var(--space-md);
+  display: flex;
+  gap: 3rem;
+  align-items: center;
+}
+.active_img_con {
+  display: flex;
+}
+.profile_con {
+  background-color: rgba(0, 0, 0, 0.5);
+  padding: 0.5rem;
+  width: 4rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 2rem;
+  margin-left: -1.4rem;
+}
+.profile_con:first-child {
+  margin-left: 0;
+}
+.profile {
+  width: 3rem;
+}
+.active_con {
+  display: flex;
+  padding: 0.5rem 1rem;
+  background-color: rgba(0, 0, 0, 0.5);
+  border-radius: 1rem;
+}
+.active_con_txt {
+  color: rgba(255, 255, 255, 0.8);
+}
+.flex_con_child {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-md);
+}
+.circle {
+  height: 3.5rem;
+  width: 3.5rem;
+  border: none;
+  border-radius: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.flex_con_child p {
+  font-size: 1.2rem;
+  font-weight: var(--font-bold);
+  line-height: 1.1;
+  color: var(--text-primary);
+}
+.flex_con_child span {
+  font-size: 1rem;
+  font-weight: 200;
+  color: rgba(255, 255, 255, 0.6);
+}
+.section_layer1 span {
+  background: var(--gradient-text);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+.customers {
+  background-color: var(--primary-color);
+}
+.transaction {
+  background-color: var(--primary-light);
+}
+/* .hero_section::before { */
+/* content: ""; */
+/* position: absolute; */
+/* inset: 0; */
+/* background: rgba(0, 0, 0, 0.5); */
+/* } */
+.section_layer1,
+.section_layer2 {
+  position: relative;
+  z-index: 1;
+}
+.explore_features_btn,
+.login_btn {
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+.open_acc_btn:hover {
+  background: var(--gradient-btn-hover);
+  color: var(--text-primary);
+}
+.explore_features_btn:hover,
+.login_btn:hover {
+  background-color: var(--hover);
+  color: var(--primary-light);
+}
